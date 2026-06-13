@@ -1,0 +1,243 @@
+.page {
+  padding: 2rem 2.5rem;
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  min-height: calc(100vh - 68px);
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.header h1 {
+  font-size: 1.9rem;
+  color: var(--brown);
+}
+
+.subtitle {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin-top: 0.2rem;
+}
+
+.headerActions {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.refreshBtn {
+  padding: 0.5rem 1.1rem;
+  background: var(--cream);
+  border: 1.5px solid rgba(92,61,46,0.2);
+  border-radius: var(--radius-sm);
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--brown);
+  transition: all 0.2s;
+}
+
+.refreshBtn:hover {
+  background: var(--cream-dark);
+}
+
+.logoutBtn {
+  padding: 0.5rem 1.1rem;
+  background: var(--brown);
+  color: var(--cream);
+  border-radius: var(--radius-sm);
+  font-size: 0.875rem;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.logoutBtn:hover {
+  background: var(--brown-mid);
+}
+
+/* STATS */
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+
+.statCard {
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+  border: 2px solid transparent;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+  cursor: pointer;
+  transition: all 0.2s;
+  text-align: center;
+  box-shadow: 0 1px 6px rgba(92,61,46,0.07);
+}
+
+.statCard:hover {
+  border-color: rgba(92,61,46,0.2);
+  transform: translateY(-2px);
+}
+
+.statActive {
+  border-color: var(--brown) !important;
+  background: rgba(92,61,46,0.05);
+}
+
+.statEmoji { font-size: 1.5rem; }
+
+.statValue {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--brown);
+  line-height: 1;
+}
+
+.statLabel {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+/* ERROR */
+.errorBox {
+  background: rgba(192,57,43,0.1);
+  border: 1px solid rgba(192,57,43,0.3);
+  color: #C0392B;
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.9rem;
+}
+
+/* TABLE CARD */
+.tableCard {
+  background: var(--white);
+  border-radius: var(--radius);
+  border: 1px solid rgba(196,154,108,0.18);
+  overflow: hidden;
+  flex: 1;
+}
+
+.tableHeader {
+  padding: 1.25rem 1.5rem;
+  border-bottom: 1px solid rgba(196,154,108,0.15);
+  display: flex;
+  align-items: center;
+}
+
+.tableHeader h3 {
+  font-size: 1rem;
+  color: var(--brown);
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.count {
+  background: var(--brown);
+  color: var(--cream);
+  padding: 0.15rem 0.55rem;
+  border-radius: 99px;
+  font-size: 0.75rem;
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 600;
+}
+
+.loading, .empty {
+  padding: 3rem;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.tableWrap { overflow-x: auto; }
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+}
+
+.table th {
+  text-align: left;
+  padding: 0.65rem 1rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+  background: var(--cream);
+  border-bottom: 1px solid rgba(196,154,108,0.2);
+  white-space: nowrap;
+}
+
+.table td {
+  padding: 0.9rem 1rem;
+  border-bottom: 1px solid rgba(196,154,108,0.1);
+  color: var(--text);
+  vertical-align: middle;
+}
+
+.table tbody tr:hover { background: rgba(245,240,232,0.5); }
+
+.tdId {
+  font-weight: 700;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+}
+
+.tdCliente { min-width: 160px; }
+
+.clienteNombre {
+  font-weight: 600;
+  color: var(--brown);
+}
+
+.tdFecha {
+  color: var(--text-muted);
+  font-size: 0.82rem;
+  white-space: nowrap;
+}
+
+.estadoSelect {
+  padding: 0.35rem 0.65rem;
+  border-radius: 99px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+  outline: none;
+  text-transform: capitalize;
+}
+
+.deleteBtn {
+  padding: 0.4rem 0.6rem;
+  background: transparent;
+  border: 1px solid rgba(192,57,43,0.2);
+  border-radius: var(--radius-sm);
+  font-size: 1rem;
+  transition: all 0.15s;
+  cursor: pointer;
+}
+
+.deleteBtn:hover {
+  background: rgba(192,57,43,0.08);
+  border-color: rgba(192,57,43,0.4);
+}
+
+@media (max-width: 900px) {
+  .statsGrid { grid-template-columns: repeat(2, 1fr); }
+  .page { padding: 1.5rem; }
+}

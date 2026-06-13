@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --cream:     #F5F0E8;
+  --cream-dark:#EDE6D6;
+  --brown:     #5C3D2E;
+  --brown-mid: #8B5E3C;
+  --brown-light:#C49A6C;
+  --wood:      #D4A96A;
+  --dark:      #1C1410;
+  --text:      #3A2E25;
+  --text-muted:#8A7060;
+  --white:     #FFFFFF;
+  --success:   #4A7C59;
+  --shadow:    0 4px 24px rgba(92,61,46,0.12);
+  --shadow-lg: 0 8px 40px rgba(92,61,46,0.18);
+  --radius:    14px;
+  --radius-sm: 8px;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--cream);
+  color: var(--text);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+  color: var(--brown);
+}
+
+button {
+  cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+  border: none;
+  outline: none;
+}
+
+a { text-decoration: none; color: inherit; }
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--cream-dark); }
+::-webkit-scrollbar-thumb { background: var(--brown-light); border-radius: 3px; }

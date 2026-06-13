@@ -1,0 +1,94 @@
+.root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  padding: 0 2.5rem;
+  height: 68px;
+  background: rgba(245, 240, 232, 0.92);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(196, 154, 108, 0.2);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  text-decoration: none;
+  margin-right: auto;
+}
+
+.brandIcon {
+  width: 36px;
+  height: 36px;
+  background: var(--brown);
+  color: var(--cream);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.brandName {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--brown);
+}
+
+.links {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.link {
+  padding: 0.45rem 1rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  transition: all 0.2s;
+}
+
+.link:hover {
+  color: var(--brown);
+  background: rgba(92, 61, 46, 0.07);
+}
+
+.active {
+  color: var(--brown) !important;
+  background: rgba(92, 61, 46, 0.1) !important;
+  font-weight: 600;
+}
+
+.cta {
+  padding: 0.5rem 1.25rem;
+  background: var(--brown);
+  color: var(--cream);
+  border-radius: var(--radius-sm);
+  font-size: 0.875rem;
+  font-weight: 600;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.cta:hover {
+  background: var(--brown-mid);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 14px rgba(92, 61, 46, 0.25);
+}
+
+.main {
+  flex: 1;
+}
